@@ -1089,6 +1089,12 @@ a {
     color: var(--accent);
 }
 
+/* ---------- Кнопка «Наверх» ---------- */
+
+.to-top {
+    display: none;
+}
+
 /* ---------- Адаптив ---------- */
 
 @media (max-width: 1040px) {
@@ -1161,9 +1167,14 @@ a {
         grid-template-columns: 1fr;
     }
 
+    .hero-visual {
+        display: none;
+    }
+
     .footer-inner {
         flex-direction: column;
         text-align: center;
+        padding-block: 26px 68px;
     }
 
     .logo-tile {
@@ -1173,12 +1184,77 @@ a {
     .logo-tile img {
         max-height: 42px;
     }
+
+    .to-top {
+        position: fixed;
+        right: 16px;
+        bottom: 16px;
+        z-index: 60;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: var(--accent);
+        color: var(--accent-ink);
+        box-shadow: var(--shadow-md);
+        transition: transform .18s ease, background-color .18s ease;
+    }
+
+    .to-top:hover {
+        background: #ffc42e;
+        transform: translateY(-1px);
+    }
+
+    .to-top:active {
+        transform: translateY(0);
+    }
+
+    .to-top:focus-visible {
+        outline-color: var(--ink-deep);
+        outline-offset: 3px;
+    }
+}
+
+@supports (animation-timeline: scroll()) {
+    @media (max-width: 760px) {
+        .to-top {
+            opacity: 0;
+            visibility: hidden;
+            animation: to-top-show linear both;
+            animation-timeline: scroll(root block);
+            animation-range: 260px 460px;
+        }
+    }
+}
+
+@keyframes to-top-show {
+    to {
+        opacity: 1;
+        visibility: visible;
+    }
 }
 
 @media (max-width: 560px) {
+    html {
+        scroll-padding-top: 68px;
+    }
+
     .header-inner {
-        min-height: 64px;
-        gap: 12px;
+        min-height: 56px;
+        gap: 10px;
+    }
+
+    .brand {
+        gap: 10px;
+        padding-block: 7px;
+    }
+
+    .brand-icon {
+        width: 30px;
+        height: 30px;
+        border-radius: 8px;
     }
 
     .brand-sub {
@@ -1186,11 +1262,37 @@ a {
     }
 
     .brand-title {
-        font-size: .92rem;
+        font-size: .86rem;
     }
 
     .header-cta {
-        padding: 10px 16px;
+        min-height: 44px;
+        padding: 8px 16px;
+        font-size: .88rem;
+    }
+
+    .hero {
+        padding-block: 36px 44px;
+    }
+
+    .eyebrow {
+        margin-bottom: 14px;
+        padding: 6px 12px;
+        font-size: .68rem;
+        letter-spacing: .02em;
+    }
+
+    .hero h1 {
+        margin-bottom: 14px;
+    }
+
+    .lead {
+        font-size: 1rem;
+        line-height: 1.55;
+    }
+
+    .hero-actions {
+        margin-top: 22px;
     }
 
     .cta-full {
@@ -1206,7 +1308,9 @@ a {
     }
 
     .hero-facts {
-        font-size: .9rem;
+        margin-top: 22px;
+        gap: 8px;
+        font-size: .86rem;
     }
 
     .section h2,
@@ -1247,6 +1351,16 @@ a {
 
     .btn:hover,
     .card:hover {
+        transform: none;
+    }
+
+    .to-top {
+        animation: none;
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .to-top:hover {
         transform: none;
     }
 }

@@ -3,16 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Документооборот пассажироперевозчика — путевые листы, отчёты и контроль сроков</title>
-    <meta name="description" content="Программа для пассажирских перевозок: путевые листы, заказ-наряды, документы для бухгалтерии, отчёты по пробегу и топливу, напоминания о продлении документов водителей и автобусов.">
+    <meta name="color-scheme" content="only light">
+    <title>Документооборот пассажироперевозчика в Беларуси — путевые листы</title>
+    <meta name="description" content="Программа для автобусных парков Беларуси: путевые листы, заказ-наряды, отчёты по пробегу и топливу, контроль сроков документов водителей и автобусов.">
     <meta name="theme-color" content="#0f2b3a">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="canonical" href="https://maker2k.github.io/busdocs/">
+    <link rel="alternate" hreflang="ru-BY" href="https://maker2k.github.io/busdocs/">
+    <link rel="alternate" hreflang="x-default" href="https://maker2k.github.io/busdocs/">
+    <link rel="alternate" type="text/plain" href="llms.txt" title="Краткая выжимка для ИИ-агентов">
+
+    <!-- Гео-таргетинг: Беларусь. Если офис в другом городе — поменяйте placename и координаты -->
+    <meta name="geo.region" content="BY">
+    <meta name="geo.placename" content="Минск">
+    <meta name="geo.position" content="53.9006;27.5590">
+    <meta name="ICBM" content="53.9006, 27.5590">
 
     <meta property="og:type" content="website">
-    <meta property="og:locale" content="ru_RU">
+    <meta property="og:locale" content="ru_BY">
+    <meta property="og:locale:alternate" content="ru_RU">
     <meta property="og:site_name" content="Документооборот пассажироперевозчика">
-    <meta property="og:title" content="Документооборот пассажироперевозчика">
-    <meta property="og:description" content="Путевые листы, заказ-наряды, отчёты по топливу и контроль сроков документов — в одной системе.">
+    <meta property="og:title" content="Документооборот пассажироперевозчика в Беларуси">
+    <meta property="og:description" content="Путевые листы, заказ-наряды, отчёты по топливу и контроль сроков документов — для автобусных парков Беларуси.">
     <meta property="og:url" content="https://maker2k.github.io/busdocs/">
     <meta name="twitter:card" content="summary_large_image">
 
@@ -22,6 +34,70 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
     <link rel="stylesheet" href="styles.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://maker2k.github.io/busdocs/#website",
+                "url": "https://maker2k.github.io/busdocs/",
+                "name": "Документооборот пассажироперевозчика",
+                "inLanguage": "ru-BY",
+                "publisher": { "@id": "https://maker2k.github.io/busdocs/#organization" }
+            },
+            {
+                "@type": "WebPage",
+                "@id": "https://maker2k.github.io/busdocs/#webpage",
+                "url": "https://maker2k.github.io/busdocs/",
+                "name": "Документооборот пассажироперевозчика в Беларуси",
+                "description": "Программа для автобусных парков и перевозчиков: путевые листы, заказ-наряды, отчёты по пробегу и топливу, контроль сроков документов.",
+                "inLanguage": "ru-BY",
+                "isPartOf": { "@id": "https://maker2k.github.io/busdocs/#website" },
+                "about": { "@id": "https://maker2k.github.io/busdocs/#software" },
+                "dateModified": "2026-12-10"
+            },
+            {
+                "@type": "Organization",
+                "@id": "https://maker2k.github.io/busdocs/#organization",
+                "name": "Документооборот пассажироперевозчика",
+                "url": "https://maker2k.github.io/busdocs/",
+                "email": "info@example.ru",
+                "telephone": "+375 29 792 13 68",
+                "areaServed": { "@type": "Country", "name": "Беларусь" },
+                "knowsAbout": [
+                    "Документооборот пассажирских перевозчиков",
+                    "Путевые листы",
+                    "Заказ-наряды",
+                    "Учёт топлива и пробега",
+                    "Контроль сроков документов водителей и автобусов",
+                    "Отчётность автобусного парка",
+                    "Перевозка детей автобусами"
+                ],
+                "contactPoint": {
+                    "@type": "ContactPoint",
+                    "telephone": "+375 29 792 13 68",
+                    "contactType": "sales",
+                    "areaServed": "BY",
+                    "availableLanguage": "ru"
+                }
+            },
+            {
+                "@type": "SoftwareApplication",
+                "@id": "https://maker2k.github.io/busdocs/#software",
+                "name": "Документооборот пассажироперевозчика",
+                "applicationCategory": "BusinessApplication",
+                "operatingSystem": "Web",
+                "inLanguage": "ru-BY",
+                "url": "https://maker2k.github.io/busdocs/",
+                "description": "Программа для автобусных парков и перевозчиков: путевые листы и заказ-наряды, отчёты по пробегу и топливу, контроль сроков документов водителей и автобусов.",
+                "areaServed": { "@type": "Country", "name": "Беларусь" },
+                "publisher": { "@id": "https://maker2k.github.io/busdocs/#organization" }
+            }
+        ]
+    }
+    </script>
 </head>
 <body id="top">
     <a class="skip-link" href="#main">Перейти к содержимому</a>
@@ -62,7 +138,7 @@
         <section class="hero">
             <div class="container hero-inner">
                 <div class="hero-copy">
-                    <p class="eyebrow">Для автобусных парков и перевозчиков</p>
+                    <p class="eyebrow">Для автобусных парков и перевозчиков Беларуси</p>
                     <h1>Документооборот пассажироперевозчика</h1>
                     <p class="lead">Полный пакет документов на рейс, отчёты по пробегу и расходу топлива, контроль сроков документов водителей и автобусов — в одной системе.</p>
                     <div class="hero-actions">
@@ -498,6 +574,7 @@
                 <div class="cta-copy">
                     <h2>Покажем систему на ваших документах</h2>
                     <p>Проведём демонстрацию, ответим на вопросы и поможем оценить, насколько программа подходит вашему парку. Ответим в течение рабочего дня.</p>
+                    <p class="cta-geo">Беларусь · демонстрация онлайн</p>
                 </div>
                 <div class="cta-actions">
                     <a class="btn btn-accent" href="tel:+375297921368">+375 29 792 13 68</a>
@@ -509,7 +586,7 @@
 
     <footer class="site-footer">
         <div class="container footer-inner">
-            <p class="footer-copy">© 2026 Документооборот пассажироперевозчика. Все права защищены.</p>
+            <p class="footer-copy">© 2026 Документооборот пассажироперевозчика, Беларусь. Все права защищены.</p>
             <nav class="footer-nav" aria-label="Навигация в подвале">
                 <a href="#about">О программе</a>
                 <a href="#features">Возможности</a>

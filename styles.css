@@ -4,6 +4,10 @@
    ============================================================ */
 
 :root {
+    /* Сайт только светлый: запрещаем браузеру авто-затемнение страницы */
+    color-scheme: light;
+    color-scheme: only light;
+
     /* Цвета */
     --ink: #0f2b3a;
     --ink-deep: #0a1f2b;
@@ -1049,6 +1053,14 @@ a {
     max-width: 46em;
     color: #c8dce6;
     font-size: 1rem;
+}
+
+.cta-copy p.cta-geo {
+    font-size: .88rem;
+    font-weight: 600;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    color: #ffd76a;
 }
 
 .cta-actions {

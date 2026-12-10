@@ -78,7 +78,7 @@ python -c "open('_tmp.txt','w',encoding='utf-8',newline='\n').write(open('vizit.
 - Внутреннее (рефакторинги, DDL, FastReport, «тех. правка») на сайт не выносить.
 - Термины страны: в Беларуси — **ГАИ**, не ГИБДД.
 - Тексты — на русском, деловой но живой тон, без канцелярита и без «максимально», «лучший на рынке».
-- Телефон `+375 29 792 13 68` — реальный контакт, менять только по просьбе владельца. Почта `info@example.ru` и домен `https://maker2k.github.io/busdocs/` — заглушки, владелец заменит сам.
+- Контакты на сайте: телефон `+375 29 792 13 68` и Telegram `@maker2k` (`https://t.me/maker2k`) — реальные, менять только по просьбе владельца. Почты на сайте нет: не добавлять `mailto:` без просьбы. Домен `https://maker2k.github.io/busdocs/` — заглушка, владелец заменит сам.
 
 ## SEO, гео и ИИ-агенты
 
@@ -87,7 +87,7 @@ python -c "open('_tmp.txt','w',encoding='utf-8',newline='\n').write(open('vizit.
 - Домен-заглушка `https://maker2k.github.io/busdocs/` прописан в `index.html` (`canonical`, `og:url`, `hreflang`, `@id` в JSON-LD), в `robots.txt`, `sitemap.xml`, `llms.txt` и `llms-full.txt`. При переезде на свой домен менять везде разом.
 - Гео в шапке `index.html`: `geo.region=BY`, `geo.placename=Минск`, `geo.position` и `ICBM` с координатами Минска (там же комментарий). Если офис в другом городе — править эти значения. Адрес офиса не выдумывать: в разметке его нет.
 - Open Graph: `og:locale=ru_BY`, альтернатива `ru_RU`. `og:image` пока отсутствует; при добавлении — файл 1200×630 в корне и теги `og:image`, `og:image:alt`.
-- JSON-LD в `index.html`: `WebSite`, `WebPage`, `Organization`, `SoftwareApplication`, у организации `areaServed` и `knowsAbout`. Не добавлять рейтинги, цены, адреса и `FAQPage` без такого же видимого текста на странице.
+- JSON-LD в `index.html`: `WebSite`, `WebPage`, `Organization`, `SoftwareApplication`, у организации `areaServed`, `knowsAbout` и `sameAs` на Telegram. Почта в разметке не используется. Не добавлять рейтинги, цены, адреса и `FAQPage` без такого же видимого текста на странице.
 - `robots.txt` — явные `Allow` для GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended и других. ИИ-краулеров не блокировать: без доступа они не смогут цитировать сайт.
 - `llms.txt` — краткая выжимка: описание, ссылки на секции, ключевые факты, FAQ, ограничения, список файлов.
 - `llms-full.txt` — полный текст страницы в markdown, дословно. Источник истины — `index.html` и история коммитов, файл лишь повторяет их.
